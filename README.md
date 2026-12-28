@@ -39,6 +39,10 @@ A PostGIS query returns nearby workers and up to three preview photos per result
 
 I generate 320-pixel WebP thumbnails with Sharp and strip embedded metadata. The directory uses smaller images for browsing. A visitor can open the portfolio when detail matters.
 
+### Thumbnail size check
+
+I compared HTTP Content-Length for three matched full-size WebP images and the thumbnails served in the directory. Together they were 85,682 bytes at full size and 16,916 bytes as thumbnails. That is about 80% fewer bytes for those three images. It is a small production sample.
+
 ### How I check the design
 
 | Scenario | Expected result |
